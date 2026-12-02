@@ -5,7 +5,7 @@
     API and doesn't create any objects in the DB. This script together
     with `perf-script-orm` will help us get an idea how much time execution
     spends inside the web stack compared to read/write from DB.
-    
+
     NOTE: The KiwiTCMS.version() API returns a static string!
 
     Sample size: R
@@ -70,4 +70,3 @@ for i in range(RANGE_SIZE):
 
         # record the results
         rpc_client.KiwiTCMS.version()
-
